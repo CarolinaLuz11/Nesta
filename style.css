@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-image: url("fondo.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+.overlay {
+  background: rgba(255, 255, 255, 0.88);
+  min-height: 100vh;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* ── Animación flotante del logo ── */
+@keyframes flotar {
+  0%   { transform: translateY(0px); }
+  50%  { transform: translateY(-12px); }
+  100% { transform: translateY(0px); }
+}
+
+.logo {
+  width: 220px;
+  max-width: 80%;
+  margin-bottom: 15px;
+  animation: flotar 3s ease-in-out infinite;
+}
+
+h1 {
+  color: #000000;
+  font-size: 2rem;
+}
+
+.contenedor {
+  max-width: 700px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.pregunta {
+  margin-bottom: 30px;
+}
+
+.pregunta h2 {
+  margin-bottom: 10px;
+  color: #6e6e2f;
+}
+
+label {
+  display: block;
+  padding: 8px 0;
+  cursor: pointer;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 12px;
+  background: #f27a32;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+#resultado {
+  text-align: center;
+}
+
+#resultado img {
+  width: 250px;
+  max-width: 100%;
+  margin: 20px auto;
+  display: block;
+}
+
+#descripcionResultado {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.oculto {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+  .contenedor {
+    padding: 20px;
+  }
+}

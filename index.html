@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>¿Qué Spaghetti Nesta sos?</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="overlay" id="overlay">
+
+<header>
+  <img src="logo.png" alt="Nesta" class="logo">
+  <h1>Descubrí qué sabor de Spaghetti Nesta sos</h1>
+</header>
+
+<div class="contenedor">
+
+<form id="test">
+
+  <div class="pregunta">
+    <h2>1. ¿Cómo te describen tus amigos?</h2>
+    <label><input type="radio" name="p1" value="morron" required> Creativo</label>
+    <label><input type="radio" name="p1" value="clasico"> Confiable</label>
+    <label><input type="radio" name="p1" value="remolacha"> Original</label>
+    <label><input type="radio" name="p1" value="huevo"> Energético</label>
+  </div>
+
+  <div class="pregunta">
+    <h2>2. ¿Qué plan elegirías?</h2>
+    <label><input type="radio" name="p2" value="morron" required> Crear algo nuevo</label>
+    <label><input type="radio" name="p2" value="clasico"> Cena familiar</label>
+    <label><input type="radio" name="p2" value="remolacha"> Visitar una muestra artística</label>
+    <label><input type="radio" name="p2" value="huevo"> Deportes y aventura</label>
+  </div>
+
+  <div class="pregunta">
+    <h2>3. ¿Qué valor te representa?</h2>
+    <label><input type="radio" name="p3" value="morron" required> Imaginación</label>
+    <label><input type="radio" name="p3" value="clasico"> Tradición</label>
+    <label><input type="radio" name="p3" value="remolacha"> Autenticidad</label>
+    <label><input type="radio" name="p3" value="huevo"> Determinación</label>
+  </div>
+
+  <div class="pregunta">
+    <h2>4. Elegí un color</h2>
+    <label><input type="radio" name="p4" value="morron" required> Naranja</label>
+    <label><input type="radio" name="p4" value="clasico"> Beige</label>
+    <label><input type="radio" name="p4" value="remolacha"> Violeta</label>
+    <label><input type="radio" name="p4" value="huevo"> Amarillo</label>
+  </div>
+
+  <div class="pregunta">
+    <h2>5. ¿Qué te identifica más?</h2>
+    <label><input type="radio" name="p5" value="morron" required> Innovar</label>
+    <label><input type="radio" name="p5" value="clasico"> Mantener lo importante</label>
+    <label><input type="radio" name="p5" value="remolacha"> Ser diferente</label>
+    <label><input type="radio" name="p5" value="huevo"> Actuar</label>
+  </div>
+
+  <div class="pregunta">
+    <h2>6. ¿Cómo preferís pasar un domingo?</h2>
+    <label><input type="radio" name="p6" value="morron" required> Pintando, dibujando o haciendo algo con las manos</label>
+    <label><input type="radio" name="p6" value="clasico"> Con la familia, comiendo rico</label>
+    <label><input type="radio" name="p6" value="remolacha"> Explorando un barrio nuevo o una feria</label>
+    <label><input type="radio" name="p6" value="huevo"> Haciendo ejercicio o saliendo a correr</label>
+  </div>
+
+  <div class="pregunta">
+    <h2>7. ¿Qué tipo de música escuchás más?</h2>
+    <label><input type="radio" name="p7" value="morron" required> Pop creativo y alternativo</label>
+    <label><input type="radio" name="p7" value="clasico"> Folclore o rock nacional clásico</label>
+    <label><input type="radio" name="p7" value="remolacha"> Indie o experimental</label>
+    <label><input type="radio" name="p7" value="huevo"> Electrónica o reggaetón</label>
+  </div>
+
+  <div class="pregunta">
+    <h2>8. ¿Qué animal te representa?</h2>
+    <label><input type="radio" name="p8" value="morron" required> Un loro </label>
+    <label><input type="radio" name="p8" value="clasico"> Un perro </label>
+    <label><input type="radio" name="p8" value="remolacha"> Un gato </label>
+    <label><input type="radio" name="p8" value="huevo"> Un águila </label>
+  </div>
+
+  <div class="pregunta">
+    <h2>9. ¿Cuál es tu mayor fortaleza?</h2>
+    <label><input type="radio" name="p9" value="morron" required> La creatividad para resolver problemas</label>
+    <label><input type="radio" name="p9" value="clasico"> La lealtad hacia quienes quiero</label>
+    <label><input type="radio" name="p9" value="remolacha"> La capacidad de ver las cosas diferente</label>
+    <label><input type="radio" name="p9" value="huevo"> La energía para nunca bajar los brazos</label>
+  </div>
+
+  <div class="pregunta">
+    <h2>10. ¿Qué frase te define?</h2>
+    <label><input type="radio" name="p10" value="morron" required> "Siempre hay una forma mejor de hacerlo"</label>
+    <label><input type="radio" name="p10" value="clasico"> "Lo más simple suele ser lo más rico"</label>
+    <label><input type="radio" name="p10" value="remolacha"> "Ser único es el mejor talento"</label>
+    <label><input type="radio" name="p10" value="huevo"> "El que no arriesga no gana"</label>
+  </div>
+
+  <button type="submit">Ver resultado</button>
+
+</form>
+
+<div id="resultado" class="oculto">
+  <h2 id="tituloResultado"></h2>
+  <img id="imagenResultado" src="" alt="Resultado">
+  <p id="descripcionResultado"></p>
+  <button onclick="location.reload()">Volver a hacer el test</button>
+</div>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
